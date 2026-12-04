@@ -1,3 +1,9 @@
+/*
+ * Descripción
+ * Autor: Gabriel Guzmán
+ * Fecha: 26/11/2026
+ */
+
 package fechas;
 
 import java.time.DayOfWeek;
